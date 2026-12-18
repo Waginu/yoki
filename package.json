@@ -33,7 +33,7 @@
     "notices": "node tools/third-party.mjs"
   },
   "devDependencies": {
-    "@cloudflare/vite-plugin": "^1.72.1",
+    "@cloudflare/vite-plugin": "^2.0.3",
     "@cloudflare/vitest-plugin": "^1.10.3",
     "@cloudflare/workers-types": "^5.20261025.1",
     "@commitlint/cli": "^21.3.0",
